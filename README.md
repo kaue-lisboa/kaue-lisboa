@@ -3,9 +3,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/SEU-USUARIO)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:seuemail@dominio.com)
 
-I am a Computer Science student at UFRGS and an Information Security student at UniRitter.
-
-Focused on building efficient solutions, understanding how systems work under the hood, and protecting them against vulnerabilities.
+I am a Computer Science student at the Federal University of Rio Grande do Sul (UFRGS) and an Information Security student at UniRitter (Centro Universitário Ritter dos Reis). My journey and curiosity in technology began at age 15, when I started a Technical Course in Informatics at the Federal Institute of Rio Grande do Sul (IFRS), building a strong foundation in programming, computer networks, and cybersecurity. Since then, I have been constantly learning through books, research, and coursework, while sharing my knowledge with others whenever possible.
 
 ---
 
