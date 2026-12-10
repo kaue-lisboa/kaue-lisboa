@@ -1,4 +1,7 @@
 # Hello, I'm Kaue! 👋
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USUARIO)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/SEU-USUARIO)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:seuemail@dominio.com)
 
 I am a Computer Science student at UFRGS and an Information Security student at UniRitter.
 
