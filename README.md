@@ -1,23 +1,27 @@
-# Olá, eu sou o Kaue! 👋
+# Hello, I'm Kaue! 👋
 
-Estudante de **Ciência da Computação na UFRGS** e de **Segurança da Informação na UniRitter**.
+I am a Computer Science student at UFRGS and an Information Security student at UniRitter.
 
-Focado em construir soluções eficientes, entender como os sistemas funcionam por baixo dos panos e protegê-los contra vulnerabilidades.
-
----
-
-### 📚 Áreas de Estudo & Interesse
-
-- 🛡️ **Segurança da Informação & Cibersegurança:** Fundamentos de defesa cibernética, análise e mitigação de vulnerabilidades, proteção de infraestrutura e boas práticas de desenvolvimento seguro.
-- 🖥️ **Programação Backend:** Desenvolvimento com **C, C++, Java, Python e SQL**, construção de APIs, lógica de servidor, modelagem de bancos de dados e arquitetura de software.
-- 🎨 **Programação Frontend:** Desenvolvimento com **HTML, CSS e JavaScript**, construção de interfaces web, usabilidade, responsividade e integração com APIs e serviços backend.
-- 🧩 **Desenvolvimento de Software:** Projeto e manutenção de aplicações, arquitetura limpa, boas práticas de código, testes, versionamento com Git/GitHub e fluxos de trabalho produtivos com **VS Code** e **IDEs JetBrains**.
-- 🌐 **Redes de Computadores & Infraestrutura:** Arquitetura TCP/IP, protocolos de rede, roteamento, hardening de serviços e simulação de ambientes (Cisco Packet Tracer).
-- 🤖 **Inteligência Artificial (IA):** Fundamentos de aprendizado de máquina, análise de dados, automação inteligente e integração de modelos em aplicações.
+Focused on building efficient solutions, understanding how systems work under the hood, and protecting them against vulnerabilities.
 
 ---
 
-### 💻 Tecnologias e Ferramentas
+### 📚 Areas of Study & Interests
+
+🛡️ Information Security & Cybersecurity: Fundamentals of cyber defense, vulnerability analysis and mitigation, infrastructure protection, and secure development best practices.
+
+🖥️ Backend Development: Development with C, C++, Java, Python, and SQL, building APIs, server-side logic, database modeling, and software architecture.
+
+🎨 Frontend Development: Development with HTML, CSS, and JavaScript, building web interfaces, usability, responsive design, and integration with APIs and backend services.
+
+🧩 Software Development: Application design and maintenance, clean architecture, coding best practices, testing, version control with Git/GitHub, and productive workflows using VS Code and JetBrains IDEs.
+
+🌐 Computer Networks & Infrastructure: TCP/IP architecture, network protocols, routing, service hardening, and network environment simulation using Cisco Packet Tracer.
+
+🤖 Artificial Intelligence (AI): Fundamentals of machine learning, data analysis, intelligent automation, and model integration into applications.
+---
+
+### 💻 Technologies & Tools
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
@@ -28,7 +32,7 @@ Focado em construir soluções eficientes, entender como os sistemas funcionam p
 
 ---
 
-### 📫 Onde me encontrar
+### 📫 Connect with Me
 
 - **LinkedIn:** [Kaue Dhogo Lisboa Reis](www.linkedin.com/in/kaue-dhogo-lisboa-reis-a39767223)
 - **E-mail:** kauelisboa10@gmail.com
